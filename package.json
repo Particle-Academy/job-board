@@ -1,6 +1,6 @@
 {
     "name": "@particle-academy/job-board",
-    "version": "0.5.1",
+    "version": "0.6.0",
     "description": "Job board UX — public listings, employer posting management, and candidate applications, built on Fancy Dev Kit primitives.",
     "keywords": [
         "jobs",
@@ -51,13 +51,13 @@
         "test:watch": "vitest"
     },
     "peerDependencies": {
-        "@particle-academy/react-fancy": ">=4",
+        "@particle-academy/react-fancy": ">=6.33.0 <7.0.0",
         "axios": ">=1",
         "react": "^19.0.0",
         "react-dom": "^19.0.0"
     },
     "devDependencies": {
-        "@particle-academy/react-fancy": "^4.16.0",
+        "@particle-academy/react-fancy": "^6.33.0",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.4",
         "axios": "^1.20.0",

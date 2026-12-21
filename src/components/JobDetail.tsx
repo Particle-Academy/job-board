@@ -44,7 +44,7 @@ export function JobDetail({
                         </Badge>
                     )}
                     {posting.is_remote && (
-                        <Badge color="green" variant="soft" size="sm">
+                        <Badge color="info" variant="soft" size="sm">
                             Remote
                         </Badge>
                     )}
@@ -79,11 +79,11 @@ export function JobDetail({
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                     {hasApplied ? (
-                        <Badge color="green" variant="soft">
+                        <Badge color="success" variant="soft">
                             You have applied
                         </Badge>
                     ) : closed ? (
-                        <Badge color="red" variant="soft">
+                        <Badge color="danger" variant="soft">
                             No longer accepting applications
                         </Badge>
                     ) : onApply ? (

@@ -68,27 +68,27 @@ export function formatPosted(iso?: string | null): string | null {
     return `Posted ${Math.floor(days / 30)} months ago`;
 }
 
-/** Fancy Badge colours, chosen so status reads at a glance. */
-export function postingStatusColor(status: JobPostingStatus): 'green' | 'zinc' | 'red' {
+/** react-fancy intent colours, so status reads at a glance and follows the theme. */
+export function postingStatusColor(status: JobPostingStatus): 'success' | 'zinc' | 'danger' {
     switch (status) {
         case 'published':
-            return 'green';
+            return 'success';
         case 'closed':
-            return 'red';
+            return 'danger';
         default:
             return 'zinc';
     }
 }
 
-export function applicationStatusColor(status: ApplicationStatus): 'green' | 'zinc' | 'red' | 'blue' {
+export function applicationStatusColor(status: ApplicationStatus): 'success' | 'zinc' | 'danger' | 'info' {
     switch (status) {
         case 'hired':
-            return 'green';
+            return 'success';
         case 'shortlisted':
-            return 'blue';
+            return 'info';
         case 'rejected':
         case 'withdrawn':
-            return 'red';
+            return 'danger';
         default:
             return 'zinc';
     }

@@ -25,7 +25,7 @@ The server half is
 npm install @particle-academy/job-board
 ```
 
-Peers: `@particle-academy/react-fancy` >=4, `react` 19, `axios` >=1.
+Peers: `@particle-academy/react-fancy` >=6.33.0 <7.0.0, `react` 19, `axios` >=1.
 
 ## Components
 

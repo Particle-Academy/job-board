@@ -110,8 +110,8 @@ describe("formatPosted", () => {
 
 describe("postingStatusColor", () => {
     it("maps the statuses that carry meaning", () => {
-        expect(postingStatusColor("published")).toBe("green");
-        expect(postingStatusColor("closed")).toBe("red");
+        expect(postingStatusColor("published")).toBe("success");
+        expect(postingStatusColor("closed")).toBe("danger");
     });
 
     it("falls back to neutral for anything else", () => {

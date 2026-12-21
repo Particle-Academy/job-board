@@ -63,7 +63,7 @@ export function ApplyForm({
             )}
 
             {!posting.accepts_applications && (
-                <Callout color="red" className="!mt-4">
+                <Callout color="danger" className="!mt-4">
                     <Text size="sm">This posting is no longer accepting applications.</Text>
                 </Callout>
             )}

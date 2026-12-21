@@ -10,7 +10,7 @@ is, is in [README.md](./README.md). Notes for working ON this repo's code are in
 npm install @particle-academy/job-board
 ```
 
-- **Peers:** `@particle-academy/react-fancy` `>=4`, `react ^19`, `react-dom ^19`,
+- **Peers:** `@particle-academy/react-fancy` `>=6.33.0 <7.0.0`, `react ^19`, `react-dom ^19`,
   `axios >=1`. They are peers so the host owns the React copy and the HTTP
   interceptors.
 - **Node:** `>=22`.

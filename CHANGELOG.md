@@ -10,6 +10,16 @@ upgrading.
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-21
+
+### Changed
+
+- **BREAKING: needs `@particle-academy/react-fancy` 6.33.0 or newer** (peer range `>=6.33.0 <7.0.0`, was `>=4`), the release that added the intent colours used below. **To do:** `npm install @particle-academy/react-fancy@^6.33.0` before or with this upgrade.
+- **BREAKING: `postingStatusColor()` and `applicationStatusColor()` return intents.** `green` is now `success`, `red` is `danger` and `blue` is `info`; `zinc` is unchanged. **If you only pass the result to a react-fancy `color` prop, do nothing.** If you compare it (`=== 'green'`) or use it as a key, use the new names; TypeScript flags both.
+- **Every colour follows the theme.** The components passed fixed hues to react-fancy, which a theme cannot restyle. They now pass intents: published, hired and "You have applied" are `success`; closed, rejected, withdrawn and submit errors are `danger`; shortlisted and Remote are `info`; the publishing notice is `warning`.
+
+  **What looks different by default:** the published, hired and "You have applied" badges move from green to emerald, and the Remote badge on a posting moves from green to blue, because it is information about the job and not a result. Everything else paints the same hue as before until a theme sets `--fancy-p-*`.
+
 ## [0.5.1] - 2026-11-19
 
 ### Changed

@@ -94,7 +94,7 @@ export function JobPostingForm({
             </Heading>
 
             {!canPublish && (
-                <Callout color="amber" className="!mt-4">
+                <Callout color="warning" className="!mt-4">
                     <Text size="sm">
                         {publishBlockedReason ??
                             'You can save drafts now. Publishing unlocks once your account is approved.'}
