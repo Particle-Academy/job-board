@@ -15,6 +15,9 @@ export interface JobDetailProps {
     className?: string;
 }
 
+const NEUTRAL_CALLOUT =
+    'border-[color:var(--fancy-border-strong,var(--color-zinc-500))] bg-[color:var(--fancy-p-neutral-50,var(--color-zinc-50))] text-[color:var(--fancy-text,var(--color-zinc-900))] dark:border-[color:var(--fancy-p-neutral-400,var(--color-zinc-400))] dark:bg-[color:var(--fancy-p-neutral-950,var(--color-zinc-950))]/50 dark:text-[color:var(--fancy-text-dark,var(--color-zinc-100))]';
+
 /** A single posting in full, with the apply call to action. */
 export function JobDetail({
     posting,
@@ -39,7 +42,7 @@ export function JobDetail({
             >
                 <div className="flex flex-wrap items-center gap-2">
                     {posting.employment_type_label && (
-                        <Badge color="zinc" variant="soft" size="sm">
+                        <Badge variant="soft" size="sm">
                             {posting.employment_type_label}
                         </Badge>
                     )}
@@ -147,7 +150,11 @@ export function JobDetail({
             )}
 
             {(posting.contact_email || posting.contact_phone) && (
-                <Callout color="zinc">
+                // Neutral: react-fancy has no neutral intent yet and Callout's
+                // default is blue, so this paints the exact colours its `zinc`
+                // did, through the theme's tokens (tailwind-merge in Callout's
+                // `cn` lets these win over the default).
+                <Callout className={NEUTRAL_CALLOUT}>
                     <Text size="sm">
                         Questions? Contact{' '}
                         {posting.contact_email && (

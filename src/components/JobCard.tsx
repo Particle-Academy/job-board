@@ -49,7 +49,6 @@ export function JobCard({
                     // shrink-0/nowrap: as a flex sibling of a long title the
                     // badge otherwise gets squeezed and wraps mid-label.
                     <Badge
-                        color="zinc"
                         variant="soft"
                         size="sm"
                         className="!shrink-0 !whitespace-nowrap"

@@ -10,6 +10,10 @@ upgrading.
 
 ## [Unreleased]
 
+### Changed
+
+- **The neutral colours follow the theme too.** The contact callout on `JobDetail` painted react-fancy's fixed `zinc` hue; it now reads `--fancy-border-strong`, `--fancy-text` / `--fancy-text-dark` and the `--fancy-p-neutral-*` primitives, each falling back to the exact colour it painted, so nothing looks different until a theme sets them. The employment-type badges drop `color="zinc"`, which was already Badge's default. Nothing to do on upgrade. A source scan test (`tests/theme-tokens.test.tsx`) now fails on any fixed colour class, hex or hue prop.
+
 ## [0.6.0] - 2026-12-21
 
 ### Changed
