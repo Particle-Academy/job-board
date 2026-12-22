@@ -10,6 +10,11 @@ upgrading.
 
 ## [Unreleased]
 
+### Security
+
+- **BREAKING:** Require Axios >=1.21.0 in the peer and development ranges for GHSA-6746-99mh-37fc (unsafe inherited unsubscribe during fetch AbortSignal cleanup). Hosts must provide a patched Axios; package APIs are unchanged.
+
+
 ## [0.7.0] - 2026-12-22
 
 ### Changed

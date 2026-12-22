@@ -11,7 +11,7 @@ npm install @particle-academy/job-board
 ```
 
 - **Peers:** `@particle-academy/react-fancy` `>=6.33.0 <7.0.0`, `react ^19`, `react-dom ^19`,
-  `axios >=1`. They are peers so the host owns the React copy and the HTTP
+  `axios >=1.21.0`. They are peers so the host owns the React copy and the HTTP
   interceptors.
 - **Node:** `>=22`.
 - **The server half** is the Composer package `particle-academy/laravel-jobs`.

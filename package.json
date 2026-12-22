@@ -52,7 +52,7 @@
     },
     "peerDependencies": {
         "@particle-academy/react-fancy": ">=6.33.0 <7.0.0",
-        "axios": ">=1",
+        "axios": ">=1.21.0",
         "react": "^19.0.0",
         "react-dom": "^19.0.0"
     },
@@ -60,7 +60,7 @@
         "@particle-academy/react-fancy": "^6.33.0",
         "@types/react": "^19.2.18",
         "@types/react-dom": "^19.2.4",
-        "axios": "^1.20.0",
+        "axios": "^1.21.0",
         "jsdom": "^29.1.1",
         "react": "^19.2.8",
         "react-dom": "^19.2.8",
