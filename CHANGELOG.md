@@ -10,10 +10,14 @@ upgrading.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-22
+
 ### Security
 
-- **BREAKING:** Require Axios >=1.21.0 in the peer and development ranges for GHSA-6746-99mh-37fc (unsafe inherited unsubscribe during fetch AbortSignal cleanup). Hosts must provide a patched Axios; package APIs are unchanged.
-
+- **BREAKING: axios 1.21.0 or later is required** (it was any 1.x). Older versions
+  can crash while cleaning up a cancelled request (GHSA-6746-99mh-37fc), though only
+  in a page that another flaw has already tampered with. **What to do:** run
+  `npm install axios@latest`. Nothing in this package's API changed.
 
 ## [0.7.0] - 2026-12-22
 
