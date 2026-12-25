@@ -91,6 +91,10 @@ constructor or call `setEmployer()`.
 `formatPay` returns `null` rather than an empty string when a posting has no pay
 information, so callers can omit the line entirely instead of printing a blank.
 
+It prints the numbers it is given. Some outside job feeds send `0` when the
+minimum is unknown, which reads as "$0–$60,000/yr"; pass `null` for that minimum
+and it reads "Up to $60,000/yr".
+
 ## A working consumer you can read
 
 [`laravel-jobs-reference`](https://github.com/Particle-Academy/laravel-jobs-reference) is a real Laravel app that installs this package from

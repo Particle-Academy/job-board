@@ -63,6 +63,9 @@ half is found with `search-backend-packages`.
   unauthenticated apply answers 401. Put `ApplyForm` behind sign-in.
 - **`formatPay` returns `null`**, not an empty string, when a posting has no pay
   information. Omit the line rather than printing a blank.
+- **`formatPay` prints a `0` minimum as given.** If an outside job feed uses `0`
+  for an unknown minimum, map it to `null` first: "$0–$60,000/yr" becomes
+  "Up to $60,000/yr". Keep `0` when it is the real minimum.
 - **A working consumer to read:**
   [`laravel-jobs-reference`](https://github.com/Particle-Academy/laravel-jobs-reference)
   installs this package from npm and drives the published `JobsClient` against

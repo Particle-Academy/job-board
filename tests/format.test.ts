@@ -23,6 +23,16 @@ describe("formatPay", () => {
         expect(out).toContain("25");
     });
 
+    it("prints a zero minimum as given, and Up to when it is null", () => {
+        // Outside feeds may send 0 for an unknown minimum. Mapping it to null
+        // is the caller's decision, because 0 can also be the real minimum.
+        const pay = { pay_max: 60000, pay_unit: "year", currency: "USD" } as const;
+
+        expect(formatPay({ ...pay, pay_min: 0 })).toMatch(/0–.*60/);
+        expect(formatPay({ ...pay, pay_min: 0 })).not.toMatch(/^Up to /);
+        expect(formatPay({ ...pay, pay_min: null })).toMatch(/^Up to .*60/);
+    });
+
     it("says From / Up to when only one end is known", () => {
         expect(formatPay({ pay_min: 45000, pay_max: null, pay_unit: "year", currency: "USD" })).toMatch(/^From /);
         expect(formatPay({ pay_min: null, pay_max: 25, pay_unit: "hour", currency: "USD" })).toMatch(/^Up to /);

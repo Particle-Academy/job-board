@@ -10,6 +10,11 @@ upgrading.
 
 ## [Unreleased]
 
+### Added
+
+- Docs: `formatPay` prints a `0` minimum as given, so map an unknown minimum from
+  an outside job feed to `null`. Behaviour is unchanged; nothing to do.
+
 ## [0.8.0] - 2026-12-22
 
 ### Security
